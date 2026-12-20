@@ -4,7 +4,7 @@ name: orbit
 
 services:
   postgres:
-    image: pgvector/pgvector:0.8.7-pg18
+    image: pgvector/pgvector:1.0.0-pg18
     restart: unless-stopped
     command: ["postgres", "-c", "shared_preload_libraries=pg_stat_statements"]
     environment:
